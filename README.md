@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/hulutech-web/signture/blob/master/images/preview.png?raw=true" width="300" />
+</p>
+
 # signture
 
 一个基于 Vue 3 的手写签名组件，支持触控/鼠标绘制、预览原图、重签与上传。
