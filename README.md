@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/hulutech-web/signture/blob/master/images/preview.png?raw=true" width="300" />
+  <img src="https://github.com/hulutech-web/signture/blob/master/images/preview.PNG?raw=true" width="300" />
 </p>
 
 # signture
