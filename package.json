@@ -1,0 +1,44 @@
+{
+  "name": "signture",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/signture.umd.js",
+  "module": "./dist/signture.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/signture.es.js",
+      "require": "./dist/signture.umd.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src/components"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "sass": "^1.93.2",
+    "sass-embedded": "^1.93.2",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5",
+    "vue-tsc": "^1.8.5"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "keywords": [
+    "vue",
+    "component",
+    "vite"
+  ],
+  "author": "yuanhaozhuzhu@hotmail.com",
+  "license": "MIT"
+}
